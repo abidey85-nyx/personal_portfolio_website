@@ -1,0 +1,95 @@
+body {
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navigation bar */
+
+header {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 1rem 2rem;
+    border-bottom: 2px solid rgb(85, 85, 255);
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 1.5rem;
+}
+
+.logo {
+    display: flex;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+a {
+    text-decoration: none;
+    color: #F9FAF8;
+}
+
+li a:hover {
+    color: blanchedalmond;
+}
+
+/* hero */
+
+.content-one {
+    display: flex;
+    background-color: #1F2937;
+    padding: 1.5rem;
+    color: #F9FAF8;
+    gap: 20%;
+    min-height: 70vh;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.hero-img {
+    border-radius: 10%;
+}
+
+.hero-one {
+    flex: 1 1 300px;
+    padding: 5%;
+}
+
+.hero-two {
+    flex: 2 1 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-paragraph {
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+
+.hero-button {
+    padding: 2%;
+    border-radius: 8%;
+    background-color: rgb(85, 85, 255);
+    border: 1px solid black;
+    color: #F9FAF8;
+}
+
+.hero-button:hover {
+    color: blanchedalmond;
+    cursor: pointer;
+}
+
+/* About - Primary content */
+
